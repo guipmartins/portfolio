@@ -85,16 +85,33 @@ O código-fonte é mantido neste repositório, enquanto a versão publicada fica
 
 [guilherme-martins.web.app](https://guilherme-martins.web.app/)
 
-## Próximas melhorias
+## Roadmap
 
-O projeto continuará recebendo atualizações, principalmente nas seguintes áreas:
+O portfólio está em evolução contínua, com foco em qualidade de software, experiência do usuário e boas práticas de desenvolvimento.
 
-- Reformulação da interface e da identidade visual;
-- Melhorias na experiência de navegação em dispositivos móveis;
-- Aprimoramento da acessibilidade;
-- Otimização de imagens e carregamento;
-- Revisão do formulário de contato;
-- Organização e manutenção do código.
+### Versão atual — v1.0
+
+- [x] Desenvolvimento da interface inicial
+- [x] Layout responsivo
+- [x] Apresentação de projetos e competências
+- [x] Integração de contato via WhatsApp
+- [x] Publicação no Firebase Hosting
+
+### Próxima versão — v2.0
+
+- [ ] Reformulação da identidade visual
+- [ ] Migração para React e TypeScript
+- [ ] Componentização da interface
+- [ ] Internacionalização (PT-BR e EN)
+- [ ] Aprimoramento da acessibilidade
+- [ ] Otimização de desempenho e SEO
+- [ ] Implementação de testes automatizados
+- [ ] Pipeline de CI/CD com GitHub Actions
+- [ ] Ampliação do catálogo de projetos
+
+## Fluxo de desenvolvimento
+
+As próximas atualizações serão organizadas por meio de issues, branches e pull requests, mantendo um histórico estruturado das alterações e facilitando a manutenção do projeto.
 
 ## Autor
 
