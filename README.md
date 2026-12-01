@@ -1,5 +1,11 @@
 # Portfólio — Guilherme Martins
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
 Este repositório contém o código-fonte do meu portfólio profissional, desenvolvido para reunir informações sobre minha experiência, formação acadêmica, competências técnicas e projetos.
 
 O projeto foi construído com HTML, CSS e JavaScript, sem utilização de frameworks, priorizando uma estrutura simples, responsiva e de fácil manutenção.
