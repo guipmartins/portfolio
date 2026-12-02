@@ -2,6 +2,7 @@
    TERMINAL ANIMADO — Python, JavaScript, TypeScript e C#
    ========================================================= */
 document.addEventListener("DOMContentLoaded", () => {
+    const tr = (pt, en) => window.portfolioT ? window.portfolioT(pt, en) : pt;
     const editor = document.getElementById("codigo-digitando");
     const arquivo = document.getElementById("terminal-arquivo");
     const linguagem = document.getElementById("terminal-linguagem");
@@ -76,13 +77,17 @@ const engineer: Developer = {
             linguagem.textContent = exemplo.linguagem;
         }
 
+        function codigoAtual() {
+            return exemplos[exemploAtual].codigo.replace("Soluções escaláveis", tr("Soluções escaláveis", "Scalable solutions")).replace("Soluções digitais", tr("Soluções digitais", "Digital solutions")).replace("Soluções robustas", tr("Soluções robustas", "Robust solutions"));
+        }
+
         function digitar() {
             if (document.hidden) {
                 agendar(digitar, 500);
                 return;
             }
 
-            const codigo = exemplos[exemploAtual].codigo;
+            const codigo = codigoAtual();
             if (caractereAtual < codigo.length) {
                 const caractere = codigo[caractereAtual];
                 editor.textContent += caractere;
@@ -106,7 +111,7 @@ const engineer: Developer = {
             clearTimeout(temporizador);
             atualizarCabecalho();
             if (movimentoReduzido.matches) {
-                editor.textContent = exemplos[exemploAtual].codigo;
+                editor.textContent = codigoAtual();
                 return;
             }
             editor.textContent = "";
@@ -120,6 +125,7 @@ const engineer: Developer = {
                 agendar(digitar, 300);
             }
         });
+        document.addEventListener("portfolio:languagechange", iniciar);
         movimentoReduzido.addEventListener("change", iniciar);
         iniciar();
     }
@@ -173,11 +179,11 @@ const engineer: Developer = {
             if (ativa) painel.setAttribute("aria-labelledby", aba.id);
         });
 
-        textoBotao.textContent = porEmail ? "Enviar por e-mail" : "Enviar pelo WhatsApp";
+        textoBotao.textContent = porEmail ? tr("Enviar por e-mail", "Send email") : tr("Enviar pelo WhatsApp", "Send via WhatsApp");
         botao.querySelector("i").className = porEmail ? "fa-regular fa-envelope" : "fa-brands fa-whatsapp";
         observacao.textContent = porEmail
-            ? "A mensagem será enviada para minha caixa de entrada. O primeiro envio pode exigir ativação do serviço."
-            : "Você será direcionado ao WhatsApp para confirmar o envio.";
+            ? tr("A mensagem será enviada para minha caixa de entrada. O primeiro envio pode exigir ativação do serviço.", "Your message will be sent to my inbox. The first submission may require service activation.")
+            : tr("Você será direcionado ao WhatsApp para confirmar o envio.", "You will be redirected to WhatsApp to confirm your message.");
         informar("");
     }
 
@@ -200,35 +206,35 @@ const engineer: Developer = {
         const nome = document.getElementById("nome").value.trim();
         const mensagem = document.getElementById("mensagem").value.trim();
         if (!nome || !mensagem) {
-            informar("Preencha seu nome e a mensagem.", "erro");
+            informar(tr("Preencha seu nome e a mensagem.", "Enter your name and message."), "erro");
             return;
         }
 
         if (canal === "whatsapp") {
-            const texto = `Olá! Me chamo ${nome}.\n\n${mensagem}`;
+            const texto = `${tr("Olá! Me chamo", "Hi! My name is")} ${nome}.\n\n${mensagem}`;
             const url = `https://wa.me/${CONTATO.whatsapp}?text=${encodeURIComponent(texto)}`;
             const novaAba = window.open(url, "_blank", "noopener,noreferrer");
             if (!novaAba) window.location.href = url;
-            informar("WhatsApp aberto. Confirme o envio da mensagem no aplicativo.", "sucesso");
+            informar(tr("WhatsApp aberto. Confirme o envio da mensagem no aplicativo.", "WhatsApp opened. Confirm your message in the app."), "sucesso");
             return;
         }
 
         const email = emailRemetente.value.trim();
         const titulo = assunto.value.trim();
         if (!email || !titulo) {
-            informar("Preencha seu e-mail e o assunto.", "erro");
+            informar(tr("Preencha seu e-mail e o assunto.", "Enter your email and subject."), "erro");
             return;
         }
 
         botao.disabled = true;
-        textoBotao.textContent = "Enviando...";
-        informar("Aguarde enquanto enviamos sua mensagem.");
+        textoBotao.textContent = tr("Enviando...", "Sending...");
+        informar(tr("Aguarde enquanto enviamos sua mensagem.", "Please wait while your message is being sent."));
         try {
             const dados = new FormData();
             dados.append("name", nome);
             dados.append("email", email);
             dados.append("_replyto", email);
-            dados.append("_subject", `Portfólio: ${titulo}`);
+            dados.append("_subject", `${tr("Portfólio", "Portfolio")}: ${titulo}`);
             dados.append("message", mensagem);
             dados.append("_captcha", "true");
 
@@ -241,15 +247,19 @@ const engineer: Developer = {
             if (!resposta.ok || retorno.success === false || retorno.success === "false") {
                 throw new Error(retorno.message || "O serviço não confirmou o recebimento.");
             }
-            informar("Solicitação recebida pelo serviço! Se for o primeiro envio, preciso ativar o formulário pelo e-mail de confirmação antes da entrega regular.", "sucesso");
+            informar(tr("Solicitação recebida pelo serviço! Se for o primeiro envio, preciso ativar o formulário pelo e-mail de confirmação antes da entrega regular.", "The service received your request. For the first submission, I may need to activate the form via a confirmation email."), "sucesso");
             formulario.reset();
         } catch (erro) {
-            informar("Não foi possível confirmar o envio. Tente novamente ou entre em contato pelo WhatsApp.", "erro");
+            informar(tr("Não foi possível confirmar o envio. Tente novamente ou entre em contato pelo WhatsApp.", "Could not confirm delivery. Try again or contact me via WhatsApp."), "erro");
             console.error("Falha no envio de e-mail:", erro);
         } finally {
             botao.disabled = false;
-            textoBotao.textContent = "Enviar por e-mail";
+            textoBotao.textContent = canal === "email" ? tr("Enviar por e-mail", "Send email") : tr("Enviar pelo WhatsApp", "Send via WhatsApp");
         }
+    });
+    document.addEventListener("portfolio:languagechange", () => {
+        selecionarCanal(canal);
+        if (botao.disabled) textoBotao.textContent = tr("Enviando...", "Sending...");
     });
     selecionarCanal("whatsapp");
 });
