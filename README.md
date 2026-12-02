@@ -1,130 +1,166 @@
-# Portfólio — Guilherme Martins
+# Guilherme Martins | Portfólio Profissional
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 
-Este repositório contém o código-fonte do meu portfólio profissional, desenvolvido para reunir informações sobre minha experiência, formação acadêmica, competências técnicas e projetos.
+Meu portfólio profissional, desenvolvido para apresentar minha trajetória na área de tecnologia, experiência com desenvolvimento de software, competências técnicas e projetos.
 
-O projeto foi construído com HTML, CSS e JavaScript, sem utilização de frameworks, priorizando uma estrutura simples, responsiva e de fácil manutenção.
+**Acesse o portfólio:** [guilherme-martins.web.app](https://guilherme-martins.web.app/)
 
-**Site:** [guilherme-martins.web.app](https://guilherme-martins.web.app/)
+**Documentação:** Português (Brasil) | [English](README.en.md)
+
+---
 
 ## Sobre o projeto
 
-A proposta do portfólio é apresentar meu trabalho como desenvolvedor de software em um ambiente próprio, reunindo minha trajetória profissional e alguns dos projetos que desenvolvi.
+Este projeto foi desenvolvido com o objetivo de criar um espaço próprio para apresentar minha experiência profissional e meus conhecimentos em desenvolvimento de software.
 
-Além de servir como apresentação profissional, o site também é um projeto em evolução, no qual pretendo aplicar melhorias de interface, acessibilidade, desempenho e organização do código.
+Construído com HTML5, CSS3 e JavaScript puro, sem utilização de frameworks, o portfólio possui uma identidade visual Dark Premium, interface responsiva e recursos interativos.
 
-Atualmente, o portfólio conta com:
+O projeto também conta com suporte a dois idiomas, permitindo que visitantes naveguem pelo conteúdo em português ou inglês.
 
-- Apresentação pessoal e profissional;
-- Informações sobre experiência e formação acadêmica;
-- Tecnologias e competências técnicas;
-- Projetos desenvolvidos;
-- Links para GitHub e LinkedIn;
-- Formulário de contato com redirecionamento para o WhatsApp;
-- Layout adaptável a diferentes tamanhos de tela.
+## Funcionalidades
 
-## Tecnologias
+- **Apresentação profissional:** informações pessoais, trajetória e experiência na área de desenvolvimento.
+- **Carreira e experiências:** apresentação da trajetória profissional e formação acadêmica.
+- **Competências técnicas:** tecnologias e ferramentas utilizadas no desenvolvimento de software.
+- **Projetos:** apresentação de projetos desenvolvidos, com navegação adaptada para dispositivos móveis.
+- **Terminal animado:** simulação de código com efeito de digitação em Python, JavaScript, TypeScript e C#.
+- **Internacionalização:** alternância entre português (PT-BR) e inglês (EN), com preferência de idioma salva no navegador.
+- **Download do currículo:** acesso direto ao currículo profissional em PDF.
+- **Contato:** opções de comunicação por WhatsApp e e-mail.
+- **Layout responsivo:** experiência adaptada para desktops, tablets e smartphones.
 
-O projeto utiliza as seguintes tecnologias e ferramentas:
+## Tecnologias e ferramentas
 
-| Tecnologia | Utilização |
+| Tecnologia | Aplicação no projeto |
 |---|---|
-| HTML5 | Estrutura e conteúdo do site |
-| CSS3 | Estilização, organização visual e responsividade |
-| JavaScript | Interações e funcionamento do formulário de contato |
+| HTML5 | Estrutura semântica e organização do conteúdo |
+| CSS3 | Identidade visual, animações, efeitos e responsividade |
+| JavaScript | Interatividade, manipulação do DOM e funcionalidades do site |
+| i18n.js | Gerenciamento das traduções e alternância de idiomas |
+| terminal.js | Controle da animação de digitação do terminal |
+| Firebase Hosting | Hospedagem e publicação do portfólio |
 | Git | Controle de versão |
-| GitHub | Repositório e histórico de desenvolvimento |
-| Firebase Hosting | Hospedagem e publicação do site |
+| GitHub | Gerenciamento do código-fonte e Pull Requests |
+| Visual Studio Code | Ambiente de desenvolvimento |
 
-O desenvolvimento é realizado no Visual Studio Code.
-
-## Estrutura do repositório
+## Estrutura do projeto
 
 ```text
 portfolio/
-├── img/                 # Imagens utilizadas no site
-├── index.html           # Página principal
-├── styles.css           # Estilos e responsividade
-├── 404.html             # Página de erro
-├── firebase.json        # Configuração do Firebase Hosting
-├── .firebaserc          # Referência ao projeto Firebase
-├── .gitignore           # Arquivos ignorados pelo Git
-└── README.md
+├── docs/
+│   └── Guilherme_Martins_CV.pdf
+├── img/
+│   └── imagens do portfólio
+├── 404.html
+├── firebase.json
+├── .firebaserc
+├── .gitignore
+├── index.html
+├── styles.css
+├── terminal.js
+├── i18n.js
+├── README.md
+└── README.en.md
 ```
 
-## Executando o projeto
+## Executando localmente
 
-Por se tratar de um site estático, não é necessário instalar dependências ou configurar um ambiente de execução específico.
+O projeto não utiliza frameworks ou dependências externas que exijam instalação via npm.
 
-Clone o repositório:
+Para executar localmente, clone o repositório:
 
 ```bash
 git clone https://github.com/guipmartins/portfolio.git
 ```
 
-Entre no diretório:
+Acesse a pasta:
 
 ```bash
 cd portfolio
 ```
 
-Abra o arquivo `index.html` no navegador. Também é possível utilizar um servidor local, como a extensão Live Server do Visual Studio Code.
+Inicie um servidor local utilizando Python:
+
+```bash
+python -m http.server 8000
+```
+
+Acesse pelo navegador:
+
+```text
+http://localhost:8000
+```
+
+Também é possível utilizar a extensão Live Server do Visual Studio Code.
 
 ## Hospedagem e publicação
 
-O site está hospedado no Firebase Hosting, utilizando o plano gratuito Spark.
+O portfólio está hospedado no Firebase Hosting.
 
-A configuração foi realizada por meio do Firebase CLI, com um site de hospedagem específico para o portfólio.
+**Endereço de produção:**
 
-As atualizações podem ser publicadas pelo terminal, desde que o ambiente esteja autenticado e tenha acesso ao projeto Firebase:
+[https://guilherme-martins.web.app/](https://guilherme-martins.web.app/)
+
+Para realizar uma publicação, é necessário ter o Firebase CLI instalado e estar autenticado em uma conta com acesso ao projeto.
+
+Comando utilizado:
 
 ```bash
-npx firebase-tools deploy --only hosting:portfolio
+npx firebase-tools deploy --only hosting:portfolio --project portifolio-web-6169c
 ```
-
-O código-fonte é mantido neste repositório, enquanto a versão publicada fica disponível em:
-
-[guilherme-martins.web.app](https://guilherme-martins.web.app/)
-
-## Roadmap
-
-O portfólio está em evolução contínua, com foco em qualidade de software, experiência do usuário e boas práticas de desenvolvimento.
-
-### Versão atual — v1.0
-
-- [x] Desenvolvimento da interface inicial
-- [x] Layout responsivo
-- [x] Apresentação de projetos e competências
-- [x] Integração de contato via WhatsApp
-- [x] Publicação no Firebase Hosting
-
-### Próxima versão — v2.0
-
-- [ ] Reformulação da identidade visual
-- [ ] Migração para React e TypeScript
-- [ ] Componentização da interface
-- [ ] Internacionalização (PT-BR e EN)
-- [ ] Aprimoramento da acessibilidade
-- [ ] Otimização de desempenho e SEO
-- [ ] Implementação de testes automatizados
-- [ ] Pipeline de CI/CD com GitHub Actions
-- [ ] Ampliação do catálogo de projetos
 
 ## Fluxo de desenvolvimento
 
-As próximas atualizações serão organizadas por meio de issues, branches e pull requests, mantendo um histórico estruturado das alterações e facilitando a manutenção do projeto.
+O desenvolvimento utiliza Git e GitHub para controle de versão e organização das alterações.
+
+As funcionalidades são desenvolvidas em branches específicas e integradas à branch principal (`main`) por meio de Pull Requests.
+
+Esse fluxo permite manter o histórico de alterações organizado e facilita a manutenção e evolução do projeto.
+
+## Roadmap
+
+O portfólio continua em desenvolvimento, com foco em aprimoramento técnico, experiência do usuário e apresentação profissional.
+
+### Funcionalidades implementadas
+
+- [x] Interface Dark Premium.
+- [x] Layout responsivo.
+- [x] Apresentação profissional e trajetória de carreira.
+- [x] Seção de competências técnicas.
+- [x] Apresentação de projetos.
+- [x] Terminal animado com múltiplas linguagens.
+- [x] Internacionalização PT-BR e EN.
+- [x] Preferência de idioma salva no navegador.
+- [x] Formulário de contato com WhatsApp e e-mail.
+- [x] Download do currículo em PDF.
+- [x] Publicação no Firebase Hosting.
+
+### Melhorias futuras
+
+- [ ] Disponibilizar o currículo também em inglês.
+- [ ] Aprimorar SEO e metadados para mecanismos de busca.
+- [ ] Implementar testes automatizados.
+- [ ] Configurar integração e publicação contínua com GitHub Actions.
+- [ ] Ampliar o catálogo de projetos apresentados.
+- [ ] Evoluir recursos de acessibilidade e desempenho.
 
 ## Autor
 
 **Guilherme Martins**
 
-Desenvolvedor de software com experiência em Python, automação de processos, integração de sistemas e desenvolvimento de soluções para ambientes corporativos.
+Desenvolvedor de Software com experiência em desenvolvimento de aplicações, automação de processos, integração de sistemas e construção de soluções para ambientes corporativos.
 
-- [LinkedIn](https://www.linkedin.com/in/jos%C3%A9-guilherme-moreira-pereira-martins/)
-- [GitHub](https://github.com/guipmartins)
-- [Portfólio](https://guilherme-martins.web.app/)
+Atualmente cursando pós-graduação em Engenharia de Software.
+
+- **LinkedIn:** [Guilherme Martins](https://www.linkedin.com/in/jos%C3%A9-guilherme-moreira-pereira-martins/)
+- **GitHub:** [guipmartins](https://github.com/guipmartins)
+- **Portfólio:** [guilherme-martins.web.app](https://guilherme-martins.web.app/)
+
+---
+
+*Desenvolvido por Guilherme Martins.*
