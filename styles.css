@@ -1131,3 +1131,14 @@ textarea.campo-form {
 @media (max-width: 540px) {
   .trajetoria-botao-curriculo { width: 100%; }
 }
+
+/* Seletor de idioma — Dark Premium */
+.nav-acoes { display:flex; align-items:center; gap:12px; flex-shrink:0; }
+.idioma-seletor { display:inline-flex; border:1px solid #383838; border-radius:5px; padding:3px; gap:2px; }
+.idioma-seletor button { border:0; border-radius:3px; background:transparent; color:var(--muted); padding:7px 9px; font-size:.75rem; font-weight:700; }
+.idioma-seletor button[aria-pressed="true"] { background:var(--primaria); color:var(--escuro); }
+.idioma-seletor button:hover:not([aria-pressed="true"]) { color:var(--claro); }
+/* Fragmentos traduzidos não devem herdar o destaque dos títulos. */
+.cabecalho h1 > .i18n-text, .secao-cabecalho h2 > .i18n-text, .trajetoria-cabecalho h3 > .i18n-text, .contatos-titulo > .i18n-text { display:inline; color:inherit; }
+@media (max-width: 850px) { .nav-container { gap:12px; } .menu { gap:14px; } .nav-acoes { gap:8px; } }
+@media (max-width: 680px) { .nav-container { flex-wrap:wrap; padding:10px 5%; gap:8px; } .menu { order:3; width:100%; justify-content:space-between; } .nav-acoes { margin-left:auto; } .nav-contato { padding:8px; gap:6px; font-size:.75rem; } .idioma-seletor button { padding:6px; } .cabecalho { padding-top:165px; } section { scroll-margin-top:125px; } }
