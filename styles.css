@@ -356,13 +356,31 @@ h3 {
   flex-wrap: wrap;
   gap: 8px;
 }
-.skills-lista span {
+.skills-lista .skill-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 38px;
   padding: 7px 10px;
   border: 1px solid #373737;
   background: #202020;
-  color: #ccc;
+  color: #d2d2d2;
   font-size: .79rem;
   border-radius: 3px;
+  transition: border-color .2s ease, background .2s ease, transform .2s ease;
+}
+.skills-lista .skill-item i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 17px;
+  font-size: 1.12rem;
+  line-height: 1;
+}
+.skills-lista .skill-item:hover {
+  border-color: var(--primaria);
+  background: #28211c;
+  transform: translateY(-2px);
 }
 .projetos-caixa {
   display: grid;

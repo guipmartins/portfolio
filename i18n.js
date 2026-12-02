@@ -241,6 +241,14 @@
     "Ferramentas",
     "Tools"
   ],
+  "skill_frontend": [
+    "Front-end",
+    "Front-end"
+  ],
+  "skill_cloud": [
+    "Cloud, DevOps e ferramentas",
+    "Cloud, DevOps and tools"
+  ],
   "t106": [
     "03 / PORTFÓLIO",
     "03 / PORTFOLIO"
