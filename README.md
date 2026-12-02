@@ -12,6 +12,8 @@ Meu portfólio profissional, desenvolvido para apresentar minha trajetória na �
 
 **Documentação:** Português (Brasil) | [English](README.en.md)
 
+---
+
 ## Sobre o projeto
 
 Este projeto foi desenvolvido com o objetivo de criar um espaço próprio para apresentar minha experiência profissional e meus conhecimentos em desenvolvimento de software.
@@ -23,12 +25,11 @@ O projeto também conta com suporte a dois idiomas, permitindo que os visitantes
 ## Funcionalidades
 
 - **Apresentação profissional:** informações pessoais, trajetória e experiência na área de desenvolvimento.
-- **Carreira e experiências:** apresentação da trajetória profissional e formação acadêmica.
+- **Carreira e experiências:** apresentação da trajetória profissional e formação acadêmica, com opção de download do currículo em PDF.
 - **Competências técnicas:** tecnologias e ferramentas organizadas em categorias, com ícones oficiais e cores originais.
 - **Projetos:** apresentação de projetos desenvolvidos, com navegação adaptada para dispositivos móveis.
 - **Terminal animado:** simulação de código com efeito de digitação em Python, JavaScript, TypeScript e C#.
 - **Internacionalização:** alternância entre português (PT-BR) e inglês (EN), com preferência de idioma salva no navegador.
-- **Download do currículo:** acesso direto ao currículo profissional em PDF.
 - **Contato:** opções de comunicação por WhatsApp e e-mail.
 - **Layout responsivo:** experiência adaptada para desktops, tablets e smartphones.
 
@@ -39,7 +40,7 @@ O projeto também conta com suporte a dois idiomas, permitindo que os visitantes
 | HTML5 | Estrutura semântica e organização do conteúdo |
 | CSS3 | Identidade visual, animações, efeitos e responsividade |
 | JavaScript | Interatividade, manipulação do DOM e funcionalidades do site |
-| Devicon | Ícones e identificação visual das tecnologias |
+| Devicon | Ícones oficiais e identificação visual das tecnologias |
 | Font Awesome | Ícones complementares da interface |
 | i18n.js | Gerenciamento de traduções e alternância de idiomas |
 | terminal.js | Controle da animação de digitação do terminal |
