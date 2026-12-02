@@ -1,72 +1,56 @@
 # Guilherme Martins | Portfólio Profissional
 
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
-[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com/)
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-Meu portfólio profissional, desenvolvido para apresentar minha
-trajetória na área de tecnologia, experiência com desenvolvimento de
-software, competências técnicas e projetos.
+Meu portfólio profissional, desenvolvido para apresentar minha trajetória na área de tecnologia, experiência com desenvolvimento de software, competências técnicas e projetos.
 
-**Acesse o portfólio:**
-[guilherme-martins.web.app](https://guilherme-martins.web.app/)
+**Acesse:** [guilherme-martins.web.app](https://guilherme-martins.web.app/)
 
 **Documentação:** Português (Brasil) | [English](README.en.md)
 
-------------------------------------------------------------------------
-
 ## Sobre o projeto
 
-Este projeto foi desenvolvido com o objetivo de criar um espaço próprio
-para apresentar minha experiência profissional e meus conhecimentos em
-desenvolvimento de software.
+Este projeto foi desenvolvido com o objetivo de criar um espaço próprio para apresentar minha experiência profissional e meus conhecimentos em desenvolvimento de software.
 
-Construído com HTML5, CSS3 e JavaScript puro, sem utilização de
-frameworks, o portfólio possui uma identidade visual Dark Premium,
-interface responsiva e recursos interativos.
+Construído com HTML5, CSS3 e JavaScript puro, sem utilização de frameworks, o portfólio possui identidade visual Dark Premium, interface responsiva e recursos interativos.
 
-O projeto também conta com suporte a dois idiomas, permitindo que
-visitantes naveguem pelo conteúdo em português ou inglês.
+O projeto também conta com suporte a dois idiomas, permitindo que os visitantes alternem entre português e inglês diretamente pela interface do site.
 
 ## Funcionalidades
 
-- **Apresentação profissional:** informações pessoais, trajetória e
-  experiência na área de desenvolvimento.
-- **Carreira e experiências:** apresentação da trajetória profissional e
-  formação acadêmica.
-- **Competências técnicas:** tecnologias e ferramentas utilizadas no
-  desenvolvimento de software.
-- **Projetos:** apresentação de projetos desenvolvidos, com navegação
-  adaptada para dispositivos móveis.
-- **Terminal animado:** simulação de código com efeito de digitação em
-  Python, JavaScript, TypeScript e C#.
-- **Internacionalização:** alternância entre português (PT-BR) e inglês
-  (EN), com preferência de idioma salva no navegador.
-- **Download do currículo:** acesso direto ao currículo profissional em
-  PDF.
+- **Apresentação profissional:** informações pessoais, trajetória e experiência na área de desenvolvimento.
+- **Carreira e experiências:** apresentação da trajetória profissional e formação acadêmica.
+- **Competências técnicas:** tecnologias e ferramentas organizadas em categorias, com ícones oficiais e cores originais.
+- **Projetos:** apresentação de projetos desenvolvidos, com navegação adaptada para dispositivos móveis.
+- **Terminal animado:** simulação de código com efeito de digitação em Python, JavaScript, TypeScript e C#.
+- **Internacionalização:** alternância entre português (PT-BR) e inglês (EN), com preferência de idioma salva no navegador.
+- **Download do currículo:** acesso direto ao currículo profissional em PDF.
 - **Contato:** opções de comunicação por WhatsApp e e-mail.
-- **Layout responsivo:** experiência adaptada para desktops, tablets e
-  smartphones.
+- **Layout responsivo:** experiência adaptada para desktops, tablets e smartphones.
 
 ## Tecnologias e ferramentas
 
-| Tecnologia         | Aplicação no projeto                                         |
-|--------------------|--------------------------------------------------------------|
-| HTML5              | Estrutura semântica e organização do conteúdo                |
-| CSS3               | Identidade visual, animações, efeitos e responsividade       |
-| JavaScript         | Interatividade, manipulação do DOM e funcionalidades do site |
-| i18n.js            | Gerenciamento das traduções e alternância de idiomas         |
-| terminal.js        | Controle da animação de digitação do terminal                |
-| Firebase Hosting   | Hospedagem e publicação do portfólio                         |
-| Git                | Controle de versão                                           |
-| GitHub             | Gerenciamento do código-fonte e Pull Requests                |
-| Visual Studio Code | Ambiente de desenvolvimento                                  |
+| Tecnologia | Aplicação no projeto |
+|---|---|
+| HTML5 | Estrutura semântica e organização do conteúdo |
+| CSS3 | Identidade visual, animações, efeitos e responsividade |
+| JavaScript | Interatividade, manipulação do DOM e funcionalidades do site |
+| Devicon | Ícones e identificação visual das tecnologias |
+| Font Awesome | Ícones complementares da interface |
+| i18n.js | Gerenciamento de traduções e alternância de idiomas |
+| terminal.js | Controle da animação de digitação do terminal |
+| Firebase Hosting | Hospedagem e publicação do portfólio |
+| Git | Controle de versão |
+| GitHub | Gerenciamento de código-fonte e Pull Requests |
+| Visual Studio Code | Ambiente de desenvolvimento |
 
 ## Estrutura do projeto
 
-``` text
+```text
 portfolio/
 ├── docs/
 │   └── Guilherme_Martins_CV.pdf
@@ -86,30 +70,29 @@ portfolio/
 
 ## Executando localmente
 
-O projeto não utiliza frameworks ou dependências externas que exijam
-instalação via npm.
+O projeto não utiliza frameworks ou dependências que exijam instalação via npm.
 
-Para executar localmente, clone o repositório:
+Clone o repositório:
 
-``` bash
+```bash
 git clone https://github.com/guipmartins/portfolio.git
 ```
 
-Acesse a pasta:
+Acesse o diretório:
 
-``` bash
+```bash
 cd portfolio
 ```
 
 Inicie um servidor local utilizando Python:
 
-``` bash
+```bash
 python -m http.server 8000
 ```
 
 Acesse pelo navegador:
 
-``` text
+```text
 http://localhost:8000
 ```
 
@@ -121,39 +104,34 @@ O portfólio está hospedado no Firebase Hosting.
 
 **Endereço de produção:**
 
-\[[https://guilherme-martins.web.app/\](https://guilherme-martins.web.app/)](https://guilherme-martins.web.app/](https://guilherme-martins.web.app/))
+[https://guilherme-martins.web.app/](https://guilherme-martins.web.app/)
 
-Para realizar uma publicação, é necessário ter o Firebase CLI instalado
-e estar autenticado em uma conta com acesso ao projeto.
+Para realizar uma publicação, é necessário ter o Firebase CLI instalado e estar autenticado em uma conta com acesso ao projeto.
 
 Comando utilizado:
 
-``` bash
+```bash
 npx firebase-tools deploy --only hosting:portfolio --project portifolio-web-6169c
 ```
 
 ## Fluxo de desenvolvimento
 
-O desenvolvimento utiliza Git e GitHub para controle de versão e
-organização das alterações.
+O desenvolvimento utiliza Git e GitHub para controle de versão e organização das alterações.
 
-As funcionalidades são desenvolvidas em branches específicas e
-integradas à branch principal (`main`) por meio de Pull Requests.
+As funcionalidades são desenvolvidas em branches específicas e integradas à branch principal (`main`) por meio de Pull Requests.
 
-Esse fluxo permite manter o histórico de alterações organizado e
-facilita a manutenção e evolução do projeto.
+Esse fluxo permite manter o histórico de mudanças organizado, facilitar revisões e garantir maior controle sobre a evolução do projeto.
 
 ## Roadmap
 
-O portfólio continua em desenvolvimento, com foco em aprimoramento
-técnico, experiência do usuário e apresentação profissional.
+O portfólio continua em desenvolvimento, com foco em aprimoramento técnico, experiência do usuário e apresentação profissional.
 
 ### Funcionalidades implementadas
 
 - [x] Interface Dark Premium.
 - [x] Layout responsivo.
 - [x] Apresentação profissional e trajetória de carreira.
-- [x] Seção de competências técnicas.
+- [x] Seção de competências técnicas com ícones das tecnologias.
 - [x] Apresentação de projetos.
 - [x] Terminal animado com múltiplas linguagens.
 - [x] Internacionalização PT-BR e EN.
@@ -161,6 +139,7 @@ técnico, experiência do usuário e apresentação profissional.
 - [x] Formulário de contato com WhatsApp e e-mail.
 - [x] Download do currículo em PDF.
 - [x] Publicação no Firebase Hosting.
+- [x] Documentação em português e inglês.
 
 ### Melhorias futuras
 
@@ -175,18 +154,10 @@ técnico, experiência do usuário e apresentação profissional.
 
 **Guilherme Martins**
 
-Desenvolvedor de Software com experiência em desenvolvimento de
-aplicações, automação de processos, integração de sistemas e construção
-de soluções para ambientes corporativos.
+Desenvolvedor de Software com experiência em desenvolvimento de aplicações, automação de processos, integração de sistemas e construção de soluções para ambientes corporativos.
 
 Atualmente cursando pós-graduação em Engenharia de Software.
 
-- **LinkedIn:** [Guilherme
-  Martins](https://www.linkedin.com/in/jos%C3%A9-guilherme-moreira-pereira-martins/)
+- **LinkedIn:** [Guilherme Martins](https://www.linkedin.com/in/jos%C3%A9-guilherme-moreira-pereira-martins/)
 - **GitHub:** [guipmartins](https://github.com/guipmartins)
-- **Portfólio:**
-  [guilherme-martins.web.app](https://guilherme-martins.web.app/)
-
-------------------------------------------------------------------------
-
-*Desenvolvido por Guilherme Martins.*
+- **Portfólio:** [guilherme-martins.web.app](https://guilherme-martins.web.app/)
